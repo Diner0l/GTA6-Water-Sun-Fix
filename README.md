@@ -14,6 +14,8 @@ Both shots are from the same spot under the same overcast sky, a few seconds apa
 - Land does darken under clouds, which makes the water look wrong.
 - Under a clear sky the game is already correct, and this fix changes nothing there.
 
+**To be clear: without clouds the patch changes nothing.** The sun glare on the water is exactly the same as without the patch. The patch only takes effect when clouds cover the sun. That is the one case where the game left the glare at full strength, and it is the only thing this patch fixes.
+
 ## Download
 
 **[Latest release](../../releases/latest)**: `watersun.elf`.
